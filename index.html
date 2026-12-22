@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CryptoLab</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside>
+    <h1>CryptoLab</h1>
+    <p>Kriptografi klasik</p>
+    <nav id="nav"></nav>
+  </aside>
+  <main>
+    <h2 id="title"></h2>
+    <p id="desc"></p>
+    <section>
+      <label for="input">Plaintext / ciphertext</label>
+      <textarea id="input" rows="6"></textarea>
+      <label for="file">Atau unggah file (menggantikan teks di atas)</label>
+      <input type="file" id="file">
+    </section>
+    <section>
+      <h3>Kunci</h3>
+      <div id="keys"></div>
+    </section>
+    <div class="actions">
+      <button id="encrypt">Encrypt</button>
+      <button id="decrypt">Decrypt</button>
+      <button id="reset" class="ghost">Reset</button>
+    </div>
+    <p id="message" role="status"></p>
+    <section>
+      <label for="output">Hasil</label>
+      <textarea id="output" rows="6" readonly></textarea>
+      <div class="actions">
+        <button id="copy" class="ghost" disabled>Copy</button>
+        <button id="download" class="ghost" disabled>Download</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
